@@ -1,9 +1,8 @@
 <h1 align="center">Hi there 👋, I'm <span style="color:#4F46E5;">Dhaifz</span></h1>
-<h3 align="center">🚀 Student | 💻 Coder | 🌱 Learner</h3>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tools
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="45" height="45"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="django" width="45" height="45"/>
