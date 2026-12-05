@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" width="980" height="520" role="img" aria-label="Hudhaifah Labang — Terminal Profile">
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="976" height="516" rx="12" fill="#16161e" stroke="#292e42" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M 3 14 Q 3 3 14 3 L 966 3 Q 977 3 977 14 L 977 38 L 3 38 Z" fill="#1a1b26"/>
+  <line x1="2" y1="38" x2="978" y2="38" stroke="#292e42" stroke-width="1.2" stroke-opacity="0.7"/>
+
+  <!-- macOS Traffic Lights -->
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+
+  <!-- Centered Terminal Title -->
+  <text x="490.0" y="25" text-anchor="middle" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12" font-weight="600" fill="#a9b1d6">hudhaifah@zamboanga: ~</text>
+
+  <!-- Left: ASCII Portrait -->
+  <g font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="10.2" font-weight="600" fill="#7ee787">
+    <text x="34" y="74" xml:space="preserve"> .          .      .                                            </text>
+    <text x="34" y="85.2" xml:space="preserve">                                    .                       . . </text>
+    <text x="34" y="96.4" xml:space="preserve">                                                                </text>
+    <text x="34" y="107.60000000000001" xml:space="preserve">                                                                </text>
+    <text x="34" y="118.80000000000001" xml:space="preserve">             .                    .      .                      </text>
+    <text x="34" y="130.0" xml:space="preserve">    .                 .                         .               </text>
+    <text x="34" y="141.2" xml:space="preserve">          .                    .           .                    </text>
+    <text x="34" y="152.39999999999998" xml:space="preserve">                                 .                   .  .       </text>
+    <text x="34" y="163.59999999999997" xml:space="preserve">      .         .              .                                </text>
+    <text x="34" y="174.79999999999995" xml:space="preserve">                      .                                      .  </text>
+    <text x="34" y="185.99999999999994" xml:space="preserve">                               .       .      .                 </text>
+    <text x="34" y="197.19999999999993" xml:space="preserve">                              .......   .                       </text>
+    <text x="34" y="208.39999999999992" xml:space="preserve">                          ..:;::+++;::,,,,.                     </text>
+    <text x="34" y="219.5999999999999" xml:space="preserve">                         ,,;??*+;;*:;*S?+,.                     </text>
+    <text x="34" y="230.7999999999999" xml:space="preserve">                         ..*%+::,*S+:;+?*,,      .              </text>
+    <text x="34" y="241.9999999999999" xml:space="preserve">                         .*+;::::;+;;::;+:.                     </text>
+    <text x="34" y="253.19999999999987" xml:space="preserve">             .         . +#S*;+;:;+:;++?S?.                     </text>
+    <text x="34" y="264.39999999999986" xml:space="preserve">                        +S@#+,:+++**+;;*#S,.            .      .</text>
+    <text x="34" y="275.59999999999985" xml:space="preserve">.                       %###*:*SS+;*%+:*S#;                     </text>
+    <text x="34" y="286.79999999999984" xml:space="preserve">                        *##@S+%#%++?S%+*SS:                     </text>
+    <text x="34" y="297.99999999999983" xml:space="preserve"> .       .             .%##@#%SS?;;?S%**SS;                     </text>
+    <text x="34" y="309.1999999999998" xml:space="preserve">.     .          .       ?@##S#%;,,;?%??S%+.                    </text>
+    <text x="34" y="320.3999999999998" xml:space="preserve">                         :@##S%*:,,:;*%%#;                      </text>
+    <text x="34" y="331.5999999999998" xml:space="preserve">                         .##@S*+;:::;+*%%.                      </text>
+    <text x="34" y="342.7999999999998" xml:space="preserve">                          %@S+++;;;;;;;*;                       </text>
+    <text x="34" y="353.9999999999998" xml:space="preserve">                .         ?#*;;::::::;;+.        .              </text>
+    <text x="34" y="365.19999999999976" xml:space="preserve">  .                    .  +*;;:,,,,,,;+*.  .        .,:,        </text>
+    <text x="34" y="376.39999999999975" xml:space="preserve">          .,.        ,?SSSSSS%%%%%%%%SSS%?%#S;,::;+?S##@*+%S+   </text>
+    <text x="34" y="387.59999999999974" xml:space="preserve">        ,%#@#%++*?%%S@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###@@@@@+  </text>
+    <text x="34" y="398.7999999999997" xml:space="preserve">   :?%?S#@@@@@@@@@@@@@###############################@@#######S%</text>
+    <text x="34" y="409.9999999999997" xml:space="preserve">  *@@@@@@#@@##########@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@@@</text>
+    <text x="34" y="421.1999999999997" xml:space="preserve"> ;@######@@@@@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@##@@##</text>
+    <text x="34" y="432.3999999999997" xml:space="preserve">:S##@@##@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@##</text>
+    <text x="34" y="443.5999999999997" xml:space="preserve">@@@@###@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+    <text x="34" y="454.79999999999967" xml:space="preserve">##@#SS#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@###</text>
+    <text x="34" y="465.99999999999966" xml:space="preserve">S#@#%#@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@#??</text>
+    <text x="34" y="477.19999999999965" xml:space="preserve">S@#SS@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#?*</text>
+    <text x="34" y="488.39999999999964" xml:space="preserve">###S#@#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#@@@@@@@@@@@@#@%?</text>
+  </g>
+
+  <!-- Right: Neofetch Info -->
+  <text x="468" y="92" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#f7768e">hudhaifah@zamboanga</text>
+  <line x1="638" y1="88" x2="944" y2="88" stroke="#414868" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="468" y="120" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="120" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Role:</text><text x="582" y="120" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">Full-Stack &amp; Mobile Developer</text>
+  <text x="468" y="144" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="144" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Education:</text><text x="582" y="144" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">BS Computer Science @ WMSU</text>
+  <text x="468" y="168" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="168" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Location:</text><text x="582" y="168" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">Zamboanga City, Philippines</text>
+  <text x="468" y="192" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="192" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Languages:</text><text x="582" y="192" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">JS/TS, Python, PHP, C++, HTML/CSS, SQL</text>
+  <text x="468" y="216" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="216" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Frontend:</text><text x="582" y="216" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">React, Astro, Tailwind CSS, Bootstrap</text>
+  <text x="468" y="240" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="240" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Mobile:</text><text x="582" y="240" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">React Native</text>
+  <text x="468" y="264" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="264" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Backend:</text><text x="582" y="264" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">Node.js, Express.js, Django, AWS Lambda, JWT</text>
+  <text x="468" y="288" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="288" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Databases:</text><text x="582" y="288" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">PostgreSQL, Supabase, MySQL, Jupyter</text>
+  <text x="468" y="312" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="312" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Tools:</text><text x="582" y="312" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="500" fill="#c0caf5">Git, Figma, Postman</text>
+  <text x="468" y="354" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="13.5" font-weight="700" fill="#f7768e">Contact</text>
+  <line x1="538" y1="350" x2="944" y2="350" stroke="#414868" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <text x="468" y="382" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="382" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Portfolio:</text><text x="582" y="382" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="600" fill="#7dcfff">itsdhaifz.vercel.app</text>
+  <text x="468" y="406" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="406" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Email:</text><text x="582" y="406" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="600" fill="#c0caf5">dhaifzlabang@gmail.com</text>
+  <text x="468" y="430" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="430" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">LinkedIn:</text><text x="582" y="430" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="600" fill="#c0caf5">linkedin.com/in/hudhaifah-labang</text>
+  <text x="468" y="454" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#565f89">.</text><text x="482" y="454" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="700" fill="#7aa2f7">Facebook:</text><text x="582" y="454" font-family="JetBrains Mono, Cascadia Code, Consolas, Courier New, monospace" font-size="12.5" font-weight="600" fill="#c0caf5">facebook.com/xzfiahd</text>
+
+  <!-- Color Palette Swatch -->
+  <rect x="768" y="482" width="22" height="14" fill="#24283b"/>
+  <rect x="790" y="482" width="22" height="14" fill="#f7768e"/>
+  <rect x="812" y="482" width="22" height="14" fill="#9ece6a"/>
+  <rect x="834" y="482" width="22" height="14" fill="#e0af68"/>
+  <rect x="856" y="482" width="22" height="14" fill="#7aa2f7"/>
+  <rect x="878" y="482" width="22" height="14" fill="#bb9af7"/>
+  <rect x="900" y="482" width="22" height="14" fill="#7dcfff"/>
+  <rect x="922" y="482" width="22" height="14" fill="#c0caf5"/>
+</svg>
